@@ -1,0 +1,42 @@
+{
+    "name": "psc-acme/bundle-order",
+    "description": "Package bundle-order for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\BundleOrder\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "symfony/string": "^7.0",
+        "symfony/routing": "^7.0",
+        "nikic/php-parser": "^5.0",
+        "doctrine/doctrine-bundle": "^2.13",
+        "illuminate/database": "^11.0",
+        "symfony/serializer": "^7.0"
+    },
+    "require-dev": {
+        "rector/rector": "^1.0",
+        "mockery/mockery": "^1.6",
+        "fakerphp/faker": "^1.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
